@@ -1,16 +1,15 @@
 <!doctype html>
-
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <title>
-      Usando o Clean Code para me tornar mais organizado (Clean Life)
-    </title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta
+      name="description"
+      content="Como aplicar princípios do Clean Code à organização da casa e da rotina."
+    />
+    <meta name="author" content="Elvis Huges" />
+    <meta name="theme-color" content="#0d1117" />
+    <title>Clean Code para uma vida mais organizada | Elvis Huges</title>
 
     <link
       href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
@@ -20,173 +19,124 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
       rel="stylesheet"
     />
-
-    <style>
-      :root {
-        --primary-color: #58a6ff;
-        --github-dark-bg: #0d1117;
-        --github-card-bg: #161b22;
-        --github-border: #30363d;
-        --text-light: #c9d1d9;
-        --text-muted: #8b949e;
-      }
-
-      body {
-        font-family:
-          "Muli",
-          -apple-system,
-          BlinkMacSystemFont,
-          Arial,
-          sans-serif;
-        background-color: var(--github-dark-bg);
-        color: var(--text-light);
-        font-size: 15px;
-        line-height: 1.6;
-        /* Espaço extra no fim para o menu mobile não cobrir o conteúdo */
-        padding-bottom: 80px;
-      }
-
-      .gh-header {
-        background: var(--github-card-bg);
-        border-bottom: 1px solid var(--github-border);
-        padding: 15px 30px;
-      }
-
-      .gh-header a {
-        color: white;
-        text-decoration: none;
-        font-weight: bold;
-      }
-
-      .article-container {
-        max-width: 760px;
-        margin: 24px auto;
-        padding: 0 16px;
-      }
-
-      .article-header {
-        border-bottom: 1px solid var(--github-border);
-        padding-bottom: 12px;
-        margin-bottom: 20px;
-      }
-
-      .article-title {
-        font-size: 2.2rem; /* Leve ajuste por ser uma fonte monoespaçada */
-        line-height: 1.2;
-        margin-bottom: 10px;
-        font-weight: 700;
-      }
-
-      .article-meta {
-        color: var(--text-muted);
-        font-size: 13px;
-      }
-
-      .article-content {
-        font-size: 16px; /* Fontes mono costumam parecer menores, aumentei 1px */
-        line-height: 1.65;
-        color: var(--text-light);
-      }
-
-      .article-content p {
-        margin-bottom: 12px;
-      }
-
-      .article-content h2 {
-        margin-top: 24px;
-        margin-bottom: 10px;
-        font-size: 1.5rem;
-        font-weight: 600;
-      }
-
-      .article-content h3 {
-        margin-top: 20px;
-        margin-bottom: 8px;
-        font-size: 1.25rem;
-      }
-
-      .tag {
-        display: inline-block;
-        padding: 2px 8px;
-        margin-right: 4px;
-        border-radius: 12px;
-        background: #21262d;
-        border: 1px solid var(--github-border);
-        color: white;
-        font-size: 12px;
-      }
-    </style>
+    <link
+      href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i"
+      rel="stylesheet"
+    />
+    <link href="../css/blog.css" rel="stylesheet" />
   </head>
 
   <body>
-    <nav class="navbar navbar-expand-md gh-header d-none d-md-flex">
-      <div class="container-xl p-0 d-flex justify-content-between w-100">
-        <a
-          href="./../blogs.html"
-          class="navbar-brand d-flex align-items-center m-0"
-        >
-          <i class="fab fa-github fa-lg mr-2 text-primary-theme"></i>
-          <span>Elvis Huges / Blogs</span>
+    <nav class="navbar navbar-expand-md gh-header d-none d-md-flex" aria-label="Navegação principal">
+      <div class="container-xl p-0 d-flex justify-content-between align-items-center w-100">
+        <a href="../index.html" class="navbar-brand d-flex align-items-center m-0">
+          <span>Elvis Huges</span>
         </a>
-        <div>
+
+        <div class="d-flex align-items-center p-2 gap-2">
           <a
-            href="./../index.html"
-            class="btn btn-sm btn-outline-primary text-light font-weight-bold px-3"
-            >← VOLTAR AO PORTFÓLIO</a
+            href="../blogs.html"
+            class="d-flex align-items-center text-decoration-none px-4 py-2 text-light glass-link rounded-pill"
+            aria-current="page"
           >
+            <i class="bi bi-book mr-2 text-primary"></i>
+            <span class="font-weight-bold text-uppercase small tracking-normal">Blog</span>
+          </a>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="../startups/index.html"
+            class="d-flex align-items-center text-decoration-none px-4 py-2 text-light glass-link rounded-pill"
+          >
+            <i class="bi bi-lightbulb-fill me-2 text-primary"></i>
+            <span class="font-weight-bold text-uppercase small tracking-normal">Startups</span>
+          </a>
         </div>
       </div>
     </nav>
 
-    <div class="article-container">
-      <header class="article-header">
-        <h1 class="article-title">
-          Usando o Clean Code para me tornar mais organizado (Clean Life)
-        </h1>
+    <main class="article-shell">
+      <a class="back-link" href="../blogs.html">
+        <i class="fas fa-arrow-left" aria-hidden="true"></i> Todos os artigos
+      </a>
 
-        <div class="article-meta">
-          <i class="far fa-calendar-alt"></i>
-          10 de Maio, 2026 &nbsp;&nbsp;
+      <article>
+        <header class="article-header">
+          <p class="eyebrow"><span></span> Clean Life</p>
+          <h1>
+            Usando o Clean Code para me tornar mais organizado
+            <em>(Clean Life)</em>
+          </h1>
+          <p class="article-deck">
+            Princípios que nasceram no desenvolvimento de software também podem
+            ajudar a deixar a casa e a rotina mais leves.
+          </p>
+          <div class="article-byline">
+            <span class="author-avatar" aria-hidden="true">EH</span>
+            <span class="byline-author">Por <strong>Elvis Huges</strong></span>
+            <span class="byline-divider" aria-hidden="true"></span>
+            <span><i class="far fa-calendar-alt" aria-hidden="true"></i> 10 de maio de 2026</span>
+          </div>
+          <div class="tag-list" aria-label="Temas do artigo">
+            <span class="tag">clean code</span>
+            <span class="tag">produtividade</span>
+            <span class="tag">organização</span>
+          </div>
+        </header>
 
-          <i class="far fa-user"></i>
-          Elvis Huges
+        <div class="article-layout">
+          <aside class="article-aside" aria-label="Sobre este artigo">
+            <span class="aside-label">Uma ideia para levar</span>
+            <p>
+              Organizar também é reduzir o que não ajuda e deixar cada coisa
+              cumprir bem o seu papel.
+            </p>
+            <span class="aside-rule"></span>
+            <span class="aside-signature">Clean Code, fora da tela.</span>
+          </aside>
+
+          <div class="article-content">
+            <p class="article-lead">
+              Quando aprendemos Clean Code, normalmente pensamos apenas em
+              software. Porém, muitos dos princípios podem ser aplicados
+              diretamente na vida pessoal.
+            </p>
+
+            <h2>Single Responsibility Principle</h2>
+            <p>
+              Cada ambiente da casa deve ter um propósito claro. Um local cheio
+              de funções diferentes tende a gerar bagunça.
+            </p>
+
+            <h2>Removendo Código Morto</h2>
+            <p>
+              Objetos que não são utilizados há meses funcionam como código
+              morto. Eles ocupam espaço e aumentam a complexidade do sistema.
+            </p>
+
+            <h2>Refatoração Contínua</h2>
+            <p>
+              Assim como fazemos refatoração em software, devemos revisar
+              periodicamente nossa rotina, nossos hábitos e nossa organização.
+            </p>
+
+            <div class="article-end">
+              <span aria-hidden="true"></span>
+              <p>Obrigado pela leitura.</p>
+              <a href="../blogs.html">Voltar para os artigos</a>
+            </div>
+          </div>
         </div>
-
-        <div class="mt-3">
-          <span class="tag">clean-code</span>
-          <span class="tag">produtividade</span>
-          <span class="tag">organização</span>
-        </div>
-      </header>
-
-      <article class="article-content">
-        <p>
-          Quando aprendemos Clean Code, normalmente pensamos apenas em software.
-          Porém, muitos dos princípios podem ser aplicados diretamente na vida
-          pessoal.
-        </p>
-
-        <h2>Single Responsibility Principle</h2>
-
-        <p>
-          Cada ambiente da casa deve ter um propósito claro. Um local cheio de
-          funções diferentes tende a gerar bagunça.
-        </p>
-
-        <h2>Removendo Código Morto</h2>
-
-        <p>
-          Objetos que não são utilizados há meses funcionam como código morto.
-          Eles ocupam espaço e aumentam a complexidade do sistema.
-        </p>
-
-        <h2>Refatoração Contínua</h2>
-
-        <p>
-          Assim como fazemos refatoração em software, devemos revisar
-          periodicamente nossa rotina, nossos hábitos e nossa organização.
-        </p>
       </article>
-    </div>
+    </main>
+
+    <footer class="article-footer">
+      <a class="site-brand" href="../index.html">Elvis Huges</a>
+      <span>Ideias para levar além do código.</span>
+    </footer>
   </body>
 </html>
