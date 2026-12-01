@@ -582,6 +582,23 @@ a:focus-visible {
   margin: 0 0 20px;
 }
 
+.article-content ul,
+.article-content ol {
+  margin: 0 0 24px;
+  padding-left: 24px;
+  color: #c9d1d9;
+}
+
+.article-content li {
+  margin-bottom: 9px;
+  padding-left: 4px;
+}
+
+.article-content li::marker {
+  color: var(--rust);
+  font-weight: 700;
+}
+
 .article-content .article-lead {
   color: var(--ink);
   font-family: var(--sans);
